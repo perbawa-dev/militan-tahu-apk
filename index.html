@@ -16,19 +16,19 @@
       color: #1E293B;
       min-height: 100vh;
       background-image:
-        url("data:image/svg+xml,%3Csvg width='160' height='160' viewBox='0 0 160 160' xmlns='http://w3.org fill='none' stroke='%2394A3B8' stroke-width='1.5' stroke-opacity='0.18' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='35' cy='38' r='12'/%3E%3Cpath d='M28 29l-4-8m18 8l4-8M31 37h.01M39 37h.01M33 42c1.5 1.5 2.5 1.5 4 0'/%3E%3Cpath d='M110 34c0-7 6-12 13-12s13 5 13 12v7h-26v-7z'/%3E%3Cpath d='M32 118l14-14m-14 0l14 14'/%3E%3Cpath d='M122 108l3.5 7 7.5 1-5.5 5 1.5 7.5-7-3.8-7 3.8 1.5-7.5-5.5-5 7.5-1z'/%3E%3Cpath d='M80 18l2.5 5 5 2.5-5 2.5-2.5 5-2.5-5-5-2.5 5-2.5z'/%3E%3C/g%3E%3C/svg%3E"),
-        radial-gradient(#E5B96E 0.9px, transparent 0.9px);
-      background-size: 160px 160px, 28px 28px;
-      padding: 20px 14px 40px;
+        url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://w3.org fill='none' stroke='%2394A3B8' stroke-width='1.8' stroke-opacity='0.28' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='38' cy='40' r='13'/%3E%3Cpath d='M30 30l-4-9m20 9l4-9M34 39h.01M42 39h.01M36 45c1.5 1.8 2.5 1.8 4 0'/%3E%3Cpath d='M122 36c0-8 7-13 14-13s14 5 14 13v8h-28v-8zM122 44h28'/%3E%3Cpath d='M34 132l16-16m-16 0l16 16'/%3E%3Cpath d='M132 118l4 8 8.5 1.2-6.2 6 1.5 8.5-7.8-4.2-7.8 4.2 1.5-8.5-6.2-6 8.5-1.2z'/%3E%3Cpath d='M88 20l3 6 6 3-6 3-3 6-3-6-6-3 6-3z'/%3E%3Crect x='78' y='132' width='22' height='16' rx='3'/%3E%3Cpath d='M83 137h12M83 142h8'/%3E%3C/g%3E%3C/svg%3E"),
+        radial-gradient(#E5B96E 1px, transparent 1px);
+      background-size: 180px 180px, 28px 28px;
+      padding: 20px 14px 42px;
       line-height: 1.55;
     }
     .container { max-width: 480px; margin: 0 auto; }
     .card {
-      background: rgba(255, 255, 255, 0.95);
-      border: 2px solid rgba(229, 185, 110, 0.8);
+      background: rgba(255, 255, 255, 0.94);
+      border: 2.5px solid #E5B96E;
       border-radius: 28px;
       padding: 26px 20px;
-      box-shadow: 0 14px 34px rgba(180, 130, 60, 0.14);
+      box-shadow: 0 16px 36px rgba(180, 130, 60, 0.16);
       text-align: center;
     }
     .badge-free {
@@ -38,18 +38,18 @@
       padding: 5px 14px; border-radius: 999px; letter-spacing: 0.4px;
       margin-bottom: 14px;
     }
-    .logo-wrap { width: 112px; height: 112px; margin: 0 auto 8px; }
+    .logo-wrap { width: 124px; height: 124px; margin: 0 auto 6px; }
     .title-rpg {
       font-family: 'Cinzel', serif;
-      font-size: 32px; font-weight: 900; letter-spacing: 1.5px;
+      font-size: 33px; font-weight: 900; letter-spacing: 1.5px;
       background: linear-gradient(180deg, #E05A5A 0%, #991B1B 65%, #B45309 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 2px 0 rgba(229, 185, 110, 0.55));
+      filter: drop-shadow(0 2px 0 rgba(229, 185, 110, 0.6));
       line-height: 1.15;
     }
     .subtitle-jp {
       display: inline-block; margin-top: 8px;
-      background: #FFF1F2; border: 1px solid #FECDD3;
+      background: #FFF1F2; border: 1.5px solid #FECDD3;
       color: #9F1239; font-size: 12px; font-weight: 800;
       padding: 5px 12px; border-radius: 10px;
     }
@@ -59,7 +59,7 @@
     .download-box {
       margin-top: 20px;
       background: #FFF9F0;
-      border: 2px solid rgba(229, 185, 110, 0.75);
+      border: 2px solid #E5B96E;
       border-radius: 22px;
       padding: 16px;
     }
@@ -92,29 +92,36 @@
     .release-note {
       margin-top: 10px; font-size: 11.5px; color: #64748B;
     }
-    .btn-share {
-      margin-top: 12px; width: 100%; padding: 11px 14px;
-      background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 14px;
-      color: #1E293B; font-size: 12.5px; font-weight: 700;
+    .share-row {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px;
+    }
+    .btn-wa {
+      padding: 11px 10px; background: #16A34A; color: #FFFFFF !important;
+      text-decoration: none; border-radius: 14px; font-size: 12px; font-weight: 800;
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+      box-shadow: 0 3px 0 #14532D;
+    }
+    .btn-copy {
+      padding: 11px 10px; background: #FFFFFF; border: 1.5px solid #CBD5E1;
+      border-radius: 14px; color: #1E293B; font-size: 12px; font-weight: 700;
       cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;
     }
-    .btn-share:active { background: #F1F5F9; }
     .grid-features {
       display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px;
     }
     .feat-card {
-      background: rgba(255, 255, 255, 0.95);
-      border: 1.5px solid rgba(229, 185, 110, 0.65);
+      background: rgba(255, 255, 255, 0.94);
+      border: 1.5px solid #E5B96E;
       border-radius: 20px; padding: 14px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
     }
     .feat-icon { font-size: 24px; margin-bottom: 4px; }
     .feat-title { font-size: 13px; font-weight: 800; color: #1E293B; }
     .feat-desc { font-size: 11.5px; color: #64748B; margin-top: 3px; }
     .guide-card {
       margin-top: 16px;
-      background: rgba(255, 255, 255, 0.95);
-      border: 1.5px solid rgba(229, 185, 110, 0.65);
+      background: rgba(255, 255, 255, 0.94);
+      border: 1.5px solid #E5B96E;
       border-radius: 24px; padding: 18px;
     }
     .guide-title {
@@ -136,14 +143,30 @@
       <div class="badge-free">🛡️ 100% GRATIS & NON-KOMERSIAL</div>
 
       <div class="logo-wrap">
-        <svg viewBox="0 0 120 120" width="112" height="112">
-          <circle cx="60" cy="60" r="44" fill="#FFF9F0" stroke="#E05A5A" stroke-width="3.5" stroke-dasharray="7 3"/>
-          <line x1="16" y1="16" x2="104" y2="104" stroke="#475569" stroke-width="5.5" stroke-linecap="round"/>
-          <line x1="104" y1="16" x2="16" y2="104" stroke="#B45309" stroke-width="5.5" stroke-linecap="round"/>
-          <path d="M60 22 L92 35 V62 C92 82 77 96 60 103 C43 96 28 82 28 62 V35 Z" fill="#FFFDF9" stroke="#E5B96E" stroke-width="4"/>
-          <path d="M60 28 L86 39 V61 C86 78 73 90 60 96 C47 90 34 78 34 61 V39 Z" fill="none" stroke="#E05A5A" stroke-width="2.2"/>
-          <text x="60" y="58" text-anchor="middle" fill="#B91C1C" font-weight="900" font-size="11.5" font-family="sans-serif">Militan</text>
-          <text x="60" y="73" text-anchor="middle" fill="#92400E" font-weight="900" font-size="12" font-family="sans-serif">Tahu</text>
+        <svg viewBox="0 0 140 140" width="124" height="124">
+          <defs>
+            <linearGradient id="shieldBg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FFFDF9"/>
+              <stop offset="100%" stop-color="#FDE68A"/>
+            </linearGradient>
+            <linearGradient id="bladeGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#E2E8F0"/>
+              <stop offset="50%" stop-color="#94A3B8"/>
+              <stop offset="100%" stop-color="#475569"/>
+            </linearGradient>
+          </defs>
+          <circle cx="70" cy="70" r="46" fill="#FFF9F0" stroke="#DC2626" stroke-width="5"/>
+          <circle cx="70" cy="70" r="40" fill="none" stroke="#E5B96E" stroke-width="1.5"/>
+          <line x1="18" y1="18" x2="122" y2="122" stroke="url(#bladeGrad)" stroke-width="6.5" stroke-linecap="round"/>
+          <line x1="14" y1="14" x2="34" y2="34" stroke="#7F1D1D" stroke-width="8" stroke-linecap="round"/>
+          <line x1="30" y1="38" x2="38" y2="30" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
+          <line x1="122" y1="18" x2="18" y2="122" stroke="url(#bladeGrad)" stroke-width="6.5" stroke-linecap="round"/>
+          <line x1="126" y1="14" x2="106" y2="34" stroke="#7F1D1D" stroke-width="8" stroke-linecap="round"/>
+          <line x1="102" y1="30" x2="110" y2="38" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
+          <path d="M70 28 L106 43 V73 C106 96 89 112 70 120 C51 112 34 96 34 73 V43 Z" fill="url(#shieldBg)" stroke="#D97706" stroke-width="4.5"/>
+          <path d="M70 35 L99 47 V72 C99 91 85 105 70 112 C55 105 41 91 41 72 V47 Z" fill="#FFFDF9" stroke="#DC2626" stroke-width="2.5"/>
+          <text x="70" y="69" text-anchor="middle" fill="#B91C1C" font-weight="900" font-size="14.5" font-family="serif">Militan</text>
+          <text x="70" y="87" text-anchor="middle" fill="#92400E" font-weight="900" font-size="15.5" font-family="serif">Tahu</text>
         </svg>
       </div>
 
@@ -160,7 +183,7 @@
         </div>
 
         <a id="downloadBtn"
-           href="https://github.com"
+           href="https://github.com/perbawa-dev/militan-tahu-apk/releases/latest/download/MilitanTahu.apk"
            class="btn-download">
           <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3"/>
@@ -168,41 +191,9 @@
           <span>Download APK Resmi</span>
         </a>
 
-        <p id="releaseNotes" class="release-note">
+        <p class="release-note">
           Android 7.0+ • Mendukung simpan progres permanen dengan Akun Google & Mode Offline.
         </p>
 
-        <button type="button" onclick="shareLink()" class="btn-share">
-          <span>📲 Bagikan Link Halaman Download ke Grup WA</span>
-        </button>
-      </div>
-    </section>
-
-    <section class="grid-features">
-      <div class="feat-card">
-        <div class="feat-icon">📘</div>
-        <div class="feat-title">Bank Soal & Kanji TG 2</div>
-        <div class="feat-desc">Latihan soal pengolahan makanan & tulis tangan Kanji.</div>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon">⚔️</div>
-        <div class="feat-title">Ujian Rank F ➔ SSS</div>
-        <div class="feat-desc">Kalahkan Boss HACCP & kumpulkan bingkai serta Gear.</div>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon">🐾</div>
-        <div class="feat-title">Taman Pet & Lelang</div>
-        <div class="feat-desc">Pelihara Pet lucu, berkebun, dan tukar item di Lelang.</div>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon">☁️</div>
-        <div class="feat-title">Auto-Save Akun Google</div>
-        <div class="feat-desc">Progres aman di awan walau ganti HP atau update APK.</div>
-      </div>
-    </section>
-
-    <section class="guide-card">
-      <h2 class="guide-title"><span>📱</span><span>Cara Instal & Update di HP Android</span></h2>
-      <ol class="guide-list">
-        <li>Ketuk tombol merah <strong>Download APK Resmi</strong> di atas sampai unduhan selesai.</li>
-        <li>Buka file <strong>MilitanTahu.apk</strong> dari notifikasi atau aplikasi <em>File Saya (My Files)</em>.</li>
+        <div class="share-row">
+          <a id="waShareBtn"
