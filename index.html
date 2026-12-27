@@ -3,177 +3,638 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Militan Tahu — Aplikasi Belajar SSW TG 2 Pengolahan Makanan</title>
-  <meta name="description" content="Download gratis aplikasi RPG belajar & simulasi ujian Tokutei Ginou 2 (SSW TG 2) Pengolahan Makanan Jepang." />
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
-  <link href="https://googleapis.com" rel="stylesheet">
+  <title>Militan Tahu — Masuk Akun Belajar SSW TG 2 Pengolahan Makanan</title>
+  <meta name="description" content="Download gratis aplikasi belajar mandiri & simulasi ujian CBT Tokutei Ginou 2 (SSW TG 2) Pengolahan Makanan bergaya RPG." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Noto+Sans+JP:wght@500;700;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --crimson: #DC2626;
+      --crimson-dark: #991B1B;
+      --coral: #E05A5A;
+      --gold: #E5B96E;
+      --gold-deep: #B45309;
+      --ink-brown: #6B2D1F;
+      --ink-primary: #0F172A;
+      --ink-secondary: #475569;
+      --ink-muted: #64748B;
+      /* Motif monoline Pet Doodle identik dengan PetDoodleCardBackdrop di aplikasi (slate-600 21% + rose-600 19%) */
+      --doodle-pattern: url("data:image/svg+xml,%3Csvg width='240' height='240' viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23475569' stroke-opacity='0.21' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(34 36) rotate(-10)'%3E%3Cpath d='M-13 -4 L-16 -16 L-5 -10 Q0 -12 5 -10 L16 -16 L13 -4 Q17 11 0 13 Q-17 11 -13 -4 Z'/%3E%3Ccircle cx='-5' cy='0' r='1.3' fill='%23475569' fill-opacity='0.21'/%3E%3Ccircle cx='5' cy='0' r='1.3' fill='%23475569' fill-opacity='0.21'/%3E%3Cpath d='M-3 5 Q0 8 3 5'/%3E%3C/g%3E%3Cg transform='translate(116 32) rotate(9)'%3E%3Cpath d='M-8 -8 L-10 -20 Q-5 -21 -3 -11 M8 -8 L10 -20 Q5 -21 3 -11'/%3E%3Cellipse cx='0' cy='2' rx='13' ry='11'/%3E%3Ccircle cx='-4.5' cy='0' r='1.2' fill='%23475569' fill-opacity='0.21'/%3E%3Ccircle cx='4.5' cy='0' r='1.2' fill='%23475569' fill-opacity='0.21'/%3E%3Cpath d='M-2 5 Q0 7 2 5'/%3E%3C/g%3E%3Cg transform='translate(198 40) rotate(-7)'%3E%3Crect x='-12' y='-10' width='24' height='20' rx='5'/%3E%3Cpath d='M-12 -3 H12' stroke='%23E11D48' stroke-opacity='0.19'/%3E%3Ccircle cx='-4.5' cy='2' r='1.3' fill='%23475569' fill-opacity='0.21'/%3E%3Ccircle cx='4.5' cy='2' r='1.3' fill='%23475569' fill-opacity='0.21'/%3E%3Cpath d='M-2.5 6.5 Q0 8.5 2.5 6.5'/%3E%3C/g%3E%3Cg transform='translate(74 108) rotate(8)'%3E%3Cellipse cx='0' cy='2' rx='13' ry='12'/%3E%3Ccircle cx='-10' cy='-9' r='4'/%3E%3Ccircle cx='10' cy='-9' r='4'/%3E%3Ccircle cx='-5' cy='1' r='2.4'/%3E%3Ccircle cx='5' cy='1' r='2.4'/%3E%3Cpath d='M-2 6 Q0 8 2 6'/%3E%3C/g%3E%3Cg transform='translate(162 114) rotate(-11)'%3E%3Cpath d='M0 -13 C11 -13 13 0 11 12 L-11 12 C-13 0 -11 -13 0 -13 Z'/%3E%3Cpath d='M-4 -1 L0 2 L4 -1' stroke='%23E11D48' stroke-opacity='0.19'/%3E%3Ccircle cx='-5' cy='-4' r='1.2' fill='%23475569' fill-opacity='0.21'/%3E%3Ccircle cx='5' cy='-4' r='1.2' fill='%23475569' fill-opacity='0.21'/%3E%3Cpath d='M-6 12 L-8 15 M6 12 L8 15'/%3E%3C/g%3E%3Cg transform='translate(32 184) rotate(11)'%3E%3Cpath d='M-13 -3 L-15 -14 L-4 -9 Q0 -11 4 -9 L15 -14 L13 -3 Q15 11 0 12 Q-15 11 -13 -3 Z'/%3E%3Cpath d='M-16 1 H-10 M-16 5 H-10 M10 1 H16 M10 5 H16'/%3E%3Ccircle cx='-4.5' cy='1' r='1.2' fill='%23475569' fill-opacity='0.21'/%3E%3Ccircle cx='4.5' cy='1' r='1.2' fill='%23475569' fill-opacity='0.21'/%3E%3Cpath d='M-2 5 Q0 7 2 5'/%3E%3C/g%3E%3Cg transform='translate(118 192) rotate(-8)'%3E%3Cpath d='M0 -12 C11 -12 15 2 13 11 C8 13 -8 13 -13 11 C-15 2 -11 -12 0 -12 Z'/%3E%3Cpath d='M-9 -10 L-12 -16 L-5 -12 M9 -10 L12 -16 L5 -12'/%3E%3Ccircle cx='-4.5' cy='-1' r='1.3' fill='%23475569' fill-opacity='0.21'/%3E%3Ccircle cx='4.5' cy='-1' r='1.3' fill='%23475569' fill-opacity='0.21'/%3E%3Cpath d='M-3 4 Q0 7 3 4'/%3E%3C/g%3E%3Cg transform='translate(204 186) rotate(10)'%3E%3Cpath d='M0 -11 C9 -4 11 7 6 9 L-6 9 C-11 7 -9 -4 0 -11 Z'/%3E%3Crect x='-4.5' y='3' width='9' height='6' rx='1.2'/%3E%3C/g%3E%3Cg transform='translate(76 58) rotate(-12)'%3E%3Cpath d='M0 -9 C7 -3 9 6 5 8 L-5 8 C-9 6 -7 -3 0 -9 Z'/%3E%3Crect x='-3.5' y='2.5' width='7' height='5' rx='1'/%3E%3C/g%3E%3Cg transform='translate(24 114) rotate(-8)'%3E%3Cpath d='M-8 6 Q-6 -7 8 -6 Q6 7 -8 6 Z M-8 6 L4 -3'/%3E%3C/g%3E%3Cg transform='translate(216 116) rotate(14)'%3E%3Cpath d='M-8 8 L8 -8'/%3E%3Cpath d='M-5 2 L-1 6' stroke='%23E11D48' stroke-opacity='0.19'/%3E%3C/g%3E%3Cg transform='translate(158 188) rotate(-14)'%3E%3Cpath d='M-7 7 L7 -7'/%3E%3Cpath d='M-4 1.5 L-1 4.5' stroke='%23E11D48' stroke-opacity='0.19'/%3E%3C/g%3E%3Cg transform='translate(154 64) rotate(6)' stroke='%23E11D48' stroke-opacity='0.19'%3E%3Cpath d='M0 -8 Q1 -1 8 0 Q1 1 0 8 Q-1 1 -8 0 Q-1 -1 0 -8 Z'/%3E%3C/g%3E%3Cg transform='translate(116 144) rotate(-9)' stroke='%23E11D48' stroke-opacity='0.19'%3E%3Cpath d='M0 -7 Q1 -1 7 0 Q1 1 0 7 Q-1 1 -7 0 Q-1 -1 0 -7 Z'/%3E%3C/g%3E%3Cg transform='translate(74 226) rotate(12)'%3E%3Cpath d='M-7 5 Q-5 -6 7 -5 Q5 6 -7 5 Z M-7 5 L3 -2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
     body {
       font-family: 'Plus Jakarta Sans', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: #FFFDF9;
-      color: #1E293B;
+      color: var(--ink-primary);
       min-height: 100vh;
+      /* Latar langit senja Jepang & nuansa RPG hangat */
+      background-color: #FFF4EC;
       background-image:
-        url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://w3.org fill='none' stroke='%2394A3B8' stroke-width='1.8' stroke-opacity='0.28' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='38' cy='40' r='13'/%3E%3Cpath d='M30 30l-4-9m20 9l4-9M34 39h.01M42 39h.01M36 45c1.5 1.8 2.5 1.8 4 0'/%3E%3Cpath d='M122 36c0-8 7-13 14-13s14 5 14 13v8h-28v-8zM122 44h28'/%3E%3Cpath d='M34 132l16-16m-16 0l16 16'/%3E%3Cpath d='M132 118l4 8 8.5 1.2-6.2 6 1.5 8.5-7.8-4.2-7.8 4.2 1.5-8.5-6.2-6 8.5-1.2z'/%3E%3Cpath d='M88 20l3 6 6 3-6 3-3 6-3-6-6-3 6-3z'/%3E%3Crect x='78' y='132' width='22' height='16' rx='3'/%3E%3Cpath d='M83 137h12M83 142h8'/%3E%3C/g%3E%3C/svg%3E"),
-        radial-gradient(#E5B96E 1px, transparent 1px);
-      background-size: 180px 180px, 28px 28px;
-      padding: 20px 14px 42px;
+        radial-gradient(circle at 18% 12%, rgba(254, 215, 170, 0.72) 0%, transparent 45%),
+        radial-gradient(circle at 86% 18%, rgba(254, 205, 211, 0.75) 0%, transparent 48%),
+        radial-gradient(circle at 50% 95%, rgba(253, 230, 138, 0.52) 0%, transparent 55%),
+        linear-gradient(180deg, #FFF7ED 0%, #FFE4E6 48%, #FEF3C7 100%);
+      padding: 20px 14px 44px;
       line-height: 1.55;
     }
-    .container { max-width: 480px; margin: 0 auto; }
+
+    .container {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    /* Bar status bergaya RPG di bagian atas */
+    .top-rpg-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .rpg-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.96);
+      border: 1.5px solid rgba(220, 38, 38, 0.42);
+      color: var(--ink-primary);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 999px;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
+    }
+
+    .rpg-pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--crimson);
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.16);
+    }
+
+    /* Kotak putih utama dengan background Pet Doodle identik aplikasi + bingkai RPG */
     .card {
-      background: rgba(255, 255, 255, 0.94);
-      border: 2.5px solid #E5B96E;
+      position: relative;
+      overflow: hidden;
+      background-color: rgba(255, 255, 255, 0.93);
+      background-image: var(--doodle-pattern);
+      background-size: 240px 240px;
+      border: 2.5px solid var(--gold);
       border-radius: 28px;
-      padding: 26px 20px;
-      box-shadow: 0 16px 36px rgba(180, 130, 60, 0.16);
+      padding: 26px 22px 24px;
+      box-shadow:
+        0 18px 40px rgba(120, 53, 15, 0.16),
+        inset 0 0 0 3px rgba(255, 255, 255, 0.85),
+        inset 0 0 0 4.5px rgba(229, 185, 110, 0.38);
       text-align: center;
     }
-    .badge-free {
-      display: inline-flex; align-items: center; gap: 6px;
-      background: #FEF3C7; border: 1.5px solid #E5B96E;
-      color: #92400E; font-size: 11px; font-weight: 800;
-      padding: 5px 14px; border-radius: 999px; letter-spacing: 0.4px;
-      margin-bottom: 14px;
+
+    /* Sudut rivet emas bergaya RPG pada kartu utama */
+    .rpg-corner {
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border: 2px solid var(--gold-deep);
+      background: #FDE68A;
+      border-radius: 3px;
+      transform: rotate(45deg);
+      box-shadow: 0 1px 3px rgba(107, 45, 31, 0.25);
+      pointer-events: none;
     }
-    .logo-wrap { width: 124px; height: 124px; margin: 0 auto 6px; }
+    .rpg-corner.tl { top: 12px; left: 12px; }
+    .rpg-corner.tr { top: 12px; right: 12px; }
+    .rpg-corner.bl { bottom: 12px; left: 12px; }
+    .rpg-corner.br { bottom: 12px; right: 12px; }
+
+    .badge-free {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(180deg, #FEF3C7 0%, #FDE68A 100%);
+      border: 1.5px solid #D97706;
+      color: #78350F;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 5px 14px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 0 rgba(180, 83, 9, 0.28);
+    }
+
+    .logo-wrap {
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 8px;
+      filter: drop-shadow(0 8px 16px rgba(107, 45, 31, 0.22));
+      animation: floatEmblem 3.4s ease-in-out infinite;
+    }
+
+    @keyframes floatEmblem {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+
+    /* Wordmark bergaya identik dengan militan_tahu_wordmark di aplikasi */
+    .wordmark-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .wordmark-laurel {
+      width: 24px;
+      height: 36px;
+      flex-shrink: 0;
+    }
+
     .title-rpg {
-      font-family: 'Cinzel', serif;
-      font-size: 33px; font-weight: 900; letter-spacing: 1.5px;
-      background: linear-gradient(180deg, #E05A5A 0%, #991B1B 65%, #B45309 100%);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 2px 0 rgba(229, 185, 110, 0.6));
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 31px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      background: linear-gradient(180deg, #F06A6A 0%, #DC3535 55%, #B91C1C 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      -webkit-text-stroke: 1.1px #6B2D1F;
+      filter: drop-shadow(0 2px 0 #F5C25C) drop-shadow(0 3px 6px rgba(107, 45, 31, 0.2));
       line-height: 1.15;
     }
+
+    /* Pill sambutan Jepang 100% identik dengan halaman Login aplikasi */
     .subtitle-jp {
-      display: inline-block; margin-top: 8px;
-      background: #FFF1F2; border: 1.5px solid #FECDD3;
-      color: #9F1239; font-size: 12px; font-weight: 800;
-      padding: 5px 12px; border-radius: 10px;
+      display: inline-block;
+      margin-top: 10px;
+      background: #FDF2F8;
+      border: 1.2px solid #FBCFE8;
+      color: #9D174D;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 999px;
+      box-shadow: 0 2px 6px rgba(157, 23, 77, 0.08);
     }
+
+    /* Judul & subjudul 100% identik dengan halaman Login aplikasi */
+    .login-heading {
+      margin-top: 15px;
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--ink-primary);
+      letter-spacing: -0.2px;
+    }
+
     .desc {
-      margin-top: 12px; font-size: 13.5px; color: #475569;
+      margin-top: 6px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      background: rgba(255, 255, 255, 0.78);
+      border-radius: 12px;
+      padding: 6px 10px;
     }
+
+    /* Kotak aksi Download bergaya panel Quest RPG */
     .download-box {
-      margin-top: 20px;
-      background: #FFF9F0;
-      border: 2px solid #E5B96E;
+      margin-top: 18px;
+      background: rgba(255, 250, 240, 0.94);
+      border: 2px solid var(--gold);
       border-radius: 22px;
       padding: 16px;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.9),
+        0 6px 16px rgba(180, 83, 9, 0.1);
     }
+
     .meta-row {
-      display: flex; flex-wrap: wrap; justify-content: center; gap: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
       margin-bottom: 14px;
     }
+
     .pill-ver {
-      background: #DCFCE7; color: #166534; border: 1px solid #86EFAC;
-      font-size: 11.5px; font-weight: 800; padding: 4px 10px; border-radius: 8px;
+      background: #DCFCE7;
+      color: #166534;
+      border: 1.2px solid #86EFAC;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 9px;
     }
+
     .pill-size {
-      background: #FFFFFF; color: #334155; border: 1px solid #CBD5E1;
-      font-size: 11.5px; font-weight: 700; padding: 4px 10px; border-radius: 8px;
+      background: #FFFFFF;
+      color: #334155;
+      border: 1.2px solid #CBD5E1;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 9px;
     }
+
     .btn-download {
-      display: flex; align-items: center; justify-content: center; gap: 10px;
-      width: 100%; padding: 15px 18px;
-      background: linear-gradient(135deg, #E05A5A 0%, #B91C1C 100%);
-      color: #FFFFFF !important; text-decoration: none;
-      font-size: 16px; font-weight: 800; border-radius: 16px;
-      box-shadow: 0 5px 0 #7F1D1D, 0 10px 20px rgba(185, 28, 28, 0.28);
-      cursor: pointer; transition: transform 0.12s ease;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 18px;
+      background: linear-gradient(180deg, #EF4444 0%, #DC2626 48%, #B91C1C 100%);
+      border: 2px solid #FDE68A;
+      color: #FFFFFF !important;
+      text-decoration: none;
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      border-radius: 16px;
+      box-shadow: 0 5px 0 #7F1D1D, 0 10px 22px rgba(185, 28, 28, 0.30);
+      cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
     }
+
+    .btn-download::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(100deg, transparent, rgba(255, 248, 220, 0.35), transparent);
+      animation: rpgSheen 3.6s ease-in-out infinite;
+    }
+
+    @keyframes rpgSheen {
+      0%, 65% { left: -120%; }
+      100% { left: 160%; }
+    }
+
     .btn-download:active {
       transform: translateY(3px);
       box-shadow: 0 2px 0 #7F1D1D, 0 5px 10px rgba(185, 28, 28, 0.25);
     }
+
     .btn-download svg { width: 22px; height: 22px; flex-shrink: 0; }
+
+    /* Garis pemisah identik dengan halaman Login aplikasi */
+    .login-divider {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 13px 0 8px;
+      color: var(--ink-muted);
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .login-divider::before,
+    .login-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: rgba(203, 213, 225, 0.9);
+    }
+
     .release-note {
-      margin-top: 10px; font-size: 11.5px; color: #64748B;
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+      font-weight: 600;
     }
+
     .share-row {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 13px;
     }
+
     .btn-wa {
-      padding: 11px 10px; background: #16A34A; color: #FFFFFF !important;
-      text-decoration: none; border-radius: 14px; font-size: 12px; font-weight: 800;
-      display: flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 11px 10px;
+      background: linear-gradient(180deg, #22C55E 0%, #16A34A 100%);
+      border: 1.5px solid #86EFAC;
+      color: #FFFFFF !important;
+      text-decoration: none;
+      border-radius: 14px;
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
       box-shadow: 0 3px 0 #14532D;
+      transition: transform 0.12s ease;
     }
+    .btn-wa:active { transform: translateY(2px); }
+
     .btn-copy {
-      padding: 11px 10px; background: #FFFFFF; border: 1.5px solid #CBD5E1;
-      border-radius: 14px; color: #1E293B; font-size: 12px; font-weight: 700;
-      cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 11px 10px;
+      background: #FFFFFF;
+      border: 1.5px solid #CBD5E1;
+      border-radius: 14px;
+      color: #1E293B;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      box-shadow: 0 3px 0 #CBD5E1;
+      transition: transform 0.12s ease;
     }
+    .btn-copy:active { transform: translateY(2px); }
+
+    /* Kartu fitur RPG (kotak putih juga memakai background doodle identik aplikasi) */
     .grid-features {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
     }
+
     .feat-card {
-      background: rgba(255, 255, 255, 0.94);
-      border: 1.5px solid #E5B96E;
-      border-radius: 20px; padding: 14px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+      background-color: rgba(255, 255, 255, 0.94);
+      background-image: var(--doodle-pattern);
+      background-size: 200px 200px;
+      border: 2px solid var(--gold);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: 0 6px 16px rgba(120, 53, 15, 0.08), inset 0 0 0 2px rgba(255, 255, 255, 0.78);
     }
-    .feat-icon { font-size: 24px; margin-bottom: 4px; }
-    .feat-title { font-size: 13px; font-weight: 800; color: #1E293B; }
-    .feat-desc { font-size: 11.5px; color: #64748B; margin-top: 3px; }
+
+    .feat-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: #FEF3C7;
+      border: 1.5px solid var(--gold);
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .feat-title { font-size: 13px; font-weight: 800; color: var(--ink-primary); }
+    .feat-desc { font-size: 11.5px; color: var(--ink-secondary); margin-top: 4px; }
+
+    /* Kotak panduan instalasi (kotak putih dengan doodle identik aplikasi) */
     .guide-card {
       margin-top: 16px;
-      background: rgba(255, 255, 255, 0.94);
-      border: 1.5px solid #E5B96E;
-      border-radius: 24px; padding: 18px;
+      background-color: rgba(255, 255, 255, 0.94);
+      background-image: var(--doodle-pattern);
+      background-size: 220px 220px;
+      border: 2px solid var(--gold);
+      border-radius: 24px;
+      padding: 18px;
+      box-shadow: 0 6px 16px rgba(120, 53, 15, 0.08), inset 0 0 0 2px rgba(255, 255, 255, 0.8);
     }
+
     .guide-title {
-      font-size: 14.5px; font-weight: 800; color: #1E293B;
-      display: flex; align-items: center; gap: 8px; margin-bottom: 10px;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--ink-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
     }
+
     .guide-list {
-      padding-left: 18px; font-size: 12.5px; color: #475569;
+      padding-left: 18px;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      background: rgba(255, 255, 255, 0.78);
+      border-radius: 14px;
+      padding-top: 8px;
+      padding-bottom: 4px;
+      padding-right: 10px;
     }
+
     .guide-list li { margin-bottom: 7px; }
-    .footer {
-      margin-top: 22px; text-align: center; font-size: 11.5px; color: #64748B;
+
+    /* Footer lisensi non-komersial identik dengan login_non_commercial_footer di aplikasi */
+    .footer-license {
+      margin-top: 16px;
+      background: rgba(15, 23, 42, 0.82);
+      border: 1.2px solid rgba(252, 211, 77, 0.58);
+      border-radius: 14px;
+      padding: 11px 14px;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 600;
+      color: #FEF3C7;
+      line-height: 1.5;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.16);
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <section class="card">
-      <div class="badge-free">🛡️ 100% GRATIS & NON-KOMERSIAL</div>
+    <!-- Bar pill atas bergaya layar Login aplikasi -->
+    <div class="top-rpg-bar">
+      <div class="rpg-pill">
+        <span class="rpg-pill-dot"></span>
+        <span>⚔️ RPG Belajar SSW TG 2</span>
+      </div>
+      <div class="rpg-pill">
+        <span>🇮🇩 ID / 🇯🇵 JP</span>
+      </div>
+    </div>
 
+    <section class="card">
+      <span class="rpg-corner tl" aria-hidden="true"></span>
+      <span class="rpg-corner tr" aria-hidden="true"></span>
+      <span class="rpg-corner bl" aria-hidden="true"></span>
+      <span class="rpg-corner br" aria-hidden="true"></span>
+
+      <div class="badge-free">🛡️ GRATIS &amp; TIDAK DIPERJUALBELIKAN</div>
+
+      <!-- Simbol aplikasi identik dengan militan_tahu_shield_logo di aplikasi -->
       <div class="logo-wrap">
-        <svg viewBox="0 0 140 140" width="124" height="124">
+        <svg viewBox="0 0 220 220" width="132" height="132" role="img" aria-label="Logo Militan Tahu">
           <defs>
-            <linearGradient id="shieldBg" x1="0" y1="0" x2="0" y2="1">
+            <linearGradient id="ringFill" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stop-color="#FFFDF9"/>
-              <stop offset="100%" stop-color="#FDE68A"/>
+              <stop offset="100%" stop-color="#FFF8EC"/>
             </linearGradient>
-            <linearGradient id="bladeGrad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#E2E8F0"/>
-              <stop offset="50%" stop-color="#94A3B8"/>
-              <stop offset="100%" stop-color="#475569"/>
+            <linearGradient id="shieldFace" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FFFDF9"/>
+              <stop offset="100%" stop-color="#FBF0D9"/>
+            </linearGradient>
+            <linearGradient id="coralRim" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F27474"/>
+              <stop offset="55%" stop-color="#DE4B4B"/>
+              <stop offset="100%" stop-color="#C53030"/>
+            </linearGradient>
+            <linearGradient id="goldPlate" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FEF08A"/>
+              <stop offset="55%" stop-color="#EAB308"/>
+              <stop offset="100%" stop-color="#B45309"/>
+            </linearGradient>
+            <linearGradient id="katanaSteel" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="45%" stop-color="#CBD5E1"/>
+              <stop offset="100%" stop-color="#64748B"/>
+            </linearGradient>
+            <linearGradient id="brushWood" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F3D08E"/>
+              <stop offset="50%" stop-color="#C8934A"/>
+              <stop offset="100%" stop-color="#8A5A23"/>
+            </linearGradient>
+            <linearGradient id="brushTip" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0%" stop-color="#FFFDF5"/>
+              <stop offset="58%" stop-color="#F5DFC2"/>
+              <stop offset="100%" stop-color="#D9483B"/>
             </linearGradient>
           </defs>
-          <circle cx="70" cy="70" r="46" fill="#FFF9F0" stroke="#DC2626" stroke-width="5"/>
-          <circle cx="70" cy="70" r="40" fill="none" stroke="#E5B96E" stroke-width="1.5"/>
-          <line x1="18" y1="18" x2="122" y2="122" stroke="url(#bladeGrad)" stroke-width="6.5" stroke-linecap="round"/>
-          <line x1="14" y1="14" x2="34" y2="34" stroke="#7F1D1D" stroke-width="8" stroke-linecap="round"/>
-          <line x1="30" y1="38" x2="38" y2="30" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
-          <line x1="122" y1="18" x2="18" y2="122" stroke="url(#bladeGrad)" stroke-width="6.5" stroke-linecap="round"/>
-          <line x1="126" y1="14" x2="106" y2="34" stroke="#7F1D1D" stroke-width="8" stroke-linecap="round"/>
-          <line x1="102" y1="30" x2="110" y2="38" stroke="#D97706" stroke-width="4" stroke-linecap="round"/>
-          <path d="M70 28 L106 43 V73 C106 96 89 112 70 120 C51 112 34 96 34 73 V43 Z" fill="url(#shieldBg)" stroke="#D97706" stroke-width="4.5"/>
-          <path d="M70 35 L99 47 V72 C99 91 85 105 70 112 C55 105 41 91 41 72 V47 Z" fill="#FFFDF9" stroke="#DC2626" stroke-width="2.5"/>
-          <text x="70" y="69" text-anchor="middle" fill="#B91C1C" font-weight="900" font-size="14.5" font-family="serif">Militan</text>
-          <text x="70" y="87" text-anchor="middle" fill="#92400E" font-weight="900" font-size="15.5" font-family="serif">Tahu</text>
+
+          <!-- Lingkaran emblem coral-merah bergaya RPG -->
+          <circle cx="110" cy="110" r="88" fill="url(#ringFill)" stroke="url(#coralRim)" stroke-width="8.5"/>
+          <circle cx="110" cy="110" r="83.5" fill="none" stroke="#8C2F2F" stroke-opacity="0.35" stroke-width="1.2"/>
+
+          <!-- Motif doodle halus di dalam lingkaran emblem -->
+          <g fill="none" stroke="#94A3B8" stroke-opacity="0.28" stroke-width="1.4" stroke-linecap="round">
+            <circle cx="62" cy="70" r="6"/>
+            <path d="M58 65 L56 60 M66 65 L68 60"/>
+            <path d="M158 76 Q165 70 172 76 Q165 82 158 76 Z M172 76 L176 72 L176 80 Z"/>
+            <path d="M48 134 L54 123 L60 134 Z"/>
+            <circle cx="164" cy="144" r="5"/>
+            <path d="M104 42 L110 34 L116 42 Z"/>
+          </g>
+
+          <!-- 4 titik kompas emas (atas, kanan, bawah, kiri) + 4 jahitan coral diagonal -->
+          <g fill="url(#goldPlate)" stroke="#6B2D1F" stroke-width="1.5" stroke-linejoin="round">
+            <polygon points="110,16 116,25 110,30 104,25"/>
+            <polygon points="204,110 195,116 190,110 195,104"/>
+            <polygon points="110,204 116,195 110,190 104,195"/>
+            <polygon points="16,110 25,116 30,110 25,104"/>
+          </g>
+          <g stroke="#B91C1C" stroke-width="2.2" stroke-linecap="round">
+            <line x1="59" y1="35" x2="67" y2="43"/>
+            <line x1="161" y1="35" x2="153" y2="43"/>
+            <line x1="59" y1="185" x2="67" y2="177"/>
+            <line x1="161" y1="185" x2="153" y2="177"/>
+          </g>
+
+          <!-- Bilah Pisau/Katana Koki (kiri atas) bersilang ke gagang katana (kanan bawah) -->
+          <g stroke="#4A251A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M22,20 C26,48 45,70 84,104 L95,93 C63,62 41,38 22,20 Z" fill="url(#katanaSteel)"/>
+            <path d="M27,28 C38,49 56,68 87,96" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.75"/>
+            <!-- Gagang katana kanan bawah -->
+            <path d="M135,146 L186,197 L197,186 L146,135 Z" fill="#C93A3A"/>
+            <path d="M144,145 L154,155 M153,154 L163,164 M162,163 L172,173 M171,172 L181,182" stroke="#FDE68A" stroke-width="2.2"/>
+            <path d="M183,194 L193,204 C197,206 204,200 202,195 L193,185 Z" fill="url(#goldPlate)"/>
+            <!-- Tsuba emas kanan -->
+            <path d="M128,154 L154,128 L159,133 L133,159 Z" fill="url(#goldPlate)"/>
+          </g>
+
+          <!-- Kuas Kaligrafi Jepang (kanan atas) bersilang ke gagang katana (kiri bawah) -->
+          <g stroke="#4A251A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+            <!-- Gagang katana kiri bawah -->
+            <path d="M85,146 L34,197 L23,186 L74,135 Z" fill="#C93A3A"/>
+            <path d="M76,145 L66,155 M67,154 L57,164 M58,163 L48,173 M49,172 L39,182" stroke="#FDE68A" stroke-width="2.2"/>
+            <path d="M37,194 L27,204 C23,206 16,200 18,195 L27,185 Z" fill="url(#goldPlate)"/>
+            <!-- Tsuba emas kiri -->
+            <path d="M92,154 L66,128 L61,133 L87,159 Z" fill="url(#goldPlate)"/>
+            <!-- Batang kayu & ferrule emas kuas -->
+            <path d="M127,82 L162,47 L173,58 L138,93 Z" fill="url(#brushWood)"/>
+            <path d="M155,54 L168,41 L179,52 L166,65 Z" fill="url(#goldPlate)"/>
+            <!-- Bulu kuas berujung merah kaligrafi -->
+            <path d="M167,43 C172,27 187,22 200,14 C198,32 192,48 178,53 Z" fill="url(#brushTip)"/>
+            <path d="M174,41 C181,32 188,28 195,21" fill="none" stroke="#991B1B" stroke-width="1.3" stroke-opacity="0.65"/>
+          </g>
+
+          <!-- Daun Laurel Emas di kiri & kanan bawah perisai -->
+          <g fill="url(#goldPlate)" stroke="#6B2D1F" stroke-width="1.6" stroke-linejoin="round">
+            <path d="M68,154 C54,144 48,131 48,116 C56,123 62,135 68,148 Z"/>
+            <path d="M64,140 C50,136 45,127 46,118 C54,122 61,129 66,138 Z"/>
+            <path d="M72,158 C57,157 49,151 48,144 C56,144 65,148 72,155 Z"/>
+            <path d="M152,154 C166,144 172,131 172,116 C164,123 158,135 152,148 Z"/>
+            <path d="M156,140 C170,136 175,127 174,118 C166,122 159,129 154,138 Z"/>
+            <path d="M148,158 C163,157 171,151 172,144 C164,144 155,148 148,155 Z"/>
+          </g>
+
+          <!-- Topi Koki (Toque Blanche) + Ikat Kepala Merah (Hachimaki) di puncak perisai -->
+          <g stroke="#5C281B" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M92,76 C84,72 82,60 91,56 C94,46 108,43 116,49 C125,46 135,54 132,64 C136,70 132,76 126,77 Z" fill="#FFFDF9"/>
+            <path d="M98,64 L99,74 M110,61 L110,74 M121,64 L120,74" stroke="#CBD5E1" stroke-width="1.6"/>
+            <!-- Pita merah berkibar ke kanan -->
+            <path d="M124,74 C133,73 142,68 147,62 C148,68 143,75 132,78 Z" fill="url(#coralRim)"/>
+            <path d="M125,79 C134,80 142,80 148,76 C145,83 137,86 126,83 Z" fill="url(#coralRim)"/>
+            <rect x="92" y="72" width="36" height="9" rx="4" fill="url(#coralRim)"/>
+          </g>
+
+          <!-- Perisai Utama Militan Tahu -->
+          <g stroke="#5C281B" stroke-width="2.4" stroke-linejoin="round">
+            <path d="M110,77 L159,95 V129 C159,156 137,176 110,188 C83,176 61,156 61,129 V95 Z" fill="url(#coralRim)"/>
+            <path d="M110,85 L151,100 V128 C151,150 133,167 110,178 C87,167 69,150 69,128 V100 Z" fill="url(#shieldFace)" stroke="#A33B2E" stroke-width="1.6"/>
+            <!-- Pelat sudut emas + paku rivet -->
+            <path d="M61,95 L79,91 L79,105 L67,108 L61,115 Z" fill="url(#goldPlate)"/>
+            <circle cx="69" cy="99" r="2.2" fill="#FFFBEB"/>
+            <path d="M159,95 L141,91 L141,105 L153,108 L159,115 Z" fill="url(#goldPlate)"/>
+            <circle cx="151" cy="99" r="2.2" fill="#FFFBEB"/>
+            <polygon points="110,76 118,82 110,91 102,82" fill="url(#goldPlate)"/>
+            <path d="M110,171 L120,180 L110,190 L100,180 Z" fill="url(#goldPlate)"/>
+            <circle cx="110" cy="180" r="2" fill="#FFFBEB"/>
+          </g>
+
+          <!-- Tulisan Militan Tahu di tengah perisai -->
+          <text x="110" y="128" text-anchor="middle" fill="#C93333" stroke="#6B2D1F" stroke-width="0.6" font-weight="900" font-size="25" font-family="'Cinzel', Georgia, serif">Militan</text>
+          <text x="110" y="156" text-anchor="middle" fill="#C93333" stroke="#6B2D1F" stroke-width="0.6" font-weight="900" font-size="27" font-family="'Cinzel', Georgia, serif">Tahu</text>
+
+          <!-- Aksen bintang, kilau emas & kepulan uap imut di sekitar perisai -->
+          <g stroke="#6B2D1F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+            <!-- Bintang emas 5 sudut kiri atas -->
+            <polygon points="78,56 81,62 88,63 83,68 84,74 78,71 72,74 73,68 68,63 75,62" fill="#FDE047"/>
+            <!-- Kilau 4 sudut emas -->
+            <path d="M180,82 Q181,87 186,88 Q181,89 180,94 Q179,89 174,88 Q179,87 180,82 Z" fill="#FDE047"/>
+            <path d="M178,142 Q179,148 185,149 Q179,150 178,156 Q177,150 171,149 Q177,148 178,142 Z" fill="#FDE047"/>
+            <path d="M136,177 Q137,182 142,183 Q137,184 136,189 Q135,184 130,183 Q135,182 136,177 Z" fill="#FDE047"/>
+            <!-- Kepulan uap kiri & kanan -->
+            <path d="M40,104 C35,103 33,96 38,93 C40,88 47,89 48,94 C52,96 51,103 46,104 Z" fill="#FFFDF9"/>
+            <path d="M178,100 C174,98 175,91 180,90 C183,86 190,89 189,95 C192,99 188,104 183,103 Z" fill="#FFFDF9"/>
+          </g>
         </svg>
       </div>
 
-      <h1 class="title-rpg">MILITAN TAHU</h1>
-      <div class="subtitle-jp">特定技能2号 飲食料品製造業 • SSW TG 2</div>
+      <!-- Wordmark bergaya RPG + daun laurel emas identik dengan halaman Login -->
+      <div class="wordmark-row">
+        <svg class="wordmark-laurel" viewBox="0 0 28 42" aria-hidden="true">
+          <g fill="#E5B96E" stroke="#6B2D1F" stroke-width="1.3">
+            <path d="M17,36 C9,30 6,19 10,8" fill="none" stroke-width="1.6"/>
+            <ellipse cx="7" cy="14" rx="3.2" ry="5.5" transform="rotate(-28 7 14)"/>
+            <ellipse cx="14" cy="18" rx="3" ry="5" transform="rotate(24 14 18)"/>
+            <ellipse cx="8" cy="24" rx="3.2" ry="5.5" transform="rotate(-32 8 24)"/>
+            <ellipse cx="15" cy="28" rx="3" ry="5" transform="rotate(22 15 28)"/>
+          </g>
+        </svg>
+        <h1 class="title-rpg">Militan Tahu</h1>
+        <svg class="wordmark-laurel" viewBox="0 0 28 42" aria-hidden="true" style="transform: scaleX(-1);">
+          <g fill="#E5B96E" stroke="#6B2D1F" stroke-width="1.3">
+            <path d="M17,36 C9,30 6,19 10,8" fill="none" stroke-width="1.6"/>
+            <ellipse cx="7" cy="14" rx="3.2" ry="5.5" transform="rotate(-28 7 14)"/>
+            <ellipse cx="14" cy="18" rx="3" ry="5" transform="rotate(24 14 18)"/>
+            <ellipse cx="8" cy="24" rx="3.2" ry="5.5" transform="rotate(-32 8 24)"/>
+            <ellipse cx="15" cy="28" rx="3" ry="5" transform="rotate(22 15 28)"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Teks sambutan Jepang 100% identik dengan halaman Login -->
+      <div class="subtitle-jp">ようこそ • 特定技能2号 飲食料品製造業</div>
+
+      <!-- Judul & deskripsi identik dengan halaman Login -->
+      <h2 class="login-heading">Masuk Akun Belajar</h2>
       <p class="desc">
-        Aplikasi belajar mandiri & simulasi ujian <strong>Tokutei Ginou 2 Pengolahan Makanan</strong> bergaya RPG dengan kamus Kanji tulis tangan, asisten AI, dan sistem Pet.
+        Masukkan nama Anda di aplikasi untuk membuka bank soal, progres Rank &amp; RPG, atau membuat akun baru.
       </p>
 
       <div class="download-box">
@@ -191,9 +652,124 @@
           <span>Download APK Resmi</span>
         </a>
 
+        <div class="login-divider">Masuk dengan Google • atau masuk lokal / offline</div>
         <p class="release-note">
-          Android 7.0+ • Mendukung simpan progres permanen dengan Akun Google & Mode Offline.
+          Android 7.0+ • Simulasi Ujian CBT • Hafalan Kanji &amp; Kata Kerja • Catatan Belajar
         </p>
 
         <div class="share-row">
           <a id="waShareBtn"
+             href="https://wa.me/?text=Yuk%20belajar%20SSW%20TG%202%20Pengolahan%20Makanan%20pakai%20aplikasi%20RPG%20gratis%20Militan%20Tahu!%20Download%20di%20sini%3A%20https%3A%2F%2Fgithub.com%2Fperbawa-dev%2Fmilitan-tahu-apk%2Freleases%2Flatest"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn-wa">
+            <span>💬 Bagikan WA</span>
+          </a>
+          <button id="copyBtn" type="button" class="btn-copy">
+            <span>🔗 Salin Link</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fitur Utama bergaya kartu Quest RPG dengan background doodle -->
+    <section class="grid-features" aria-label="Fitur Aplikasi">
+      <article class="feat-card">
+        <div class="feat-icon">⚔️</div>
+        <div class="feat-title">Simulasi Ujian CBT</div>
+        <p class="feat-desc">Bank soal SSW TG 2 Pengolahan Makanan, mode Resmi &amp; Boss Rank F–SSS.</p>
+      </article>
+      <article class="feat-card">
+        <div class="feat-icon">✍️</div>
+        <div class="feat-title">Hafalan Kanji &amp; Kata Kerja</div>
+        <p class="feat-desc">Kamus Kanji, furigana, bacaan romaji, dan contoh kalimat kerja nyata.</p>
+      </article>
+      <article class="feat-card">
+        <div class="feat-icon">🐾</div>
+        <div class="feat-title">Progres Rank &amp; RPG</div>
+        <p class="feat-desc">Koleksi 100 Pet, 100 Equipment, Ekspedisi, Balai Lelang &amp; Papan Peringkat.</p>
+      </article>
+      <article class="feat-card">
+        <div class="feat-icon">☁️</div>
+        <div class="feat-title">Google &amp; Mode Offline</div>
+        <p class="feat-desc">Simpan progres permanen di akun Google atau belajar lokal tanpa internet.</p>
+      </article>
+    </section>
+
+    <!-- Panduan Instalasi bergaya RPG dengan background doodle -->
+    <section class="guide-card">
+      <h3 class="guide-title">📜 Panduan Instalasi APK</h3>
+      <ol class="guide-list">
+        <li>Ketuk tombol <strong>Download APK Resmi</strong> di atas dan tunggu file <strong>MilitanTahu.apk</strong> selesai diunduh.</li>
+        <li>Buka file APK dari notifikasi atau folder <em>Download</em>. Jika diminta, aktifkan izin <strong>Instal aplikasi tidak dikenal</strong>.</li>
+        <li>Buka aplikasi <strong>Militan Tahu</strong>, lalu pilih <strong>Masuk dengan Google</strong> atau masukkan nama untuk mulai belajar.</li>
+      </ol>
+    </section>
+
+    <!-- Footer lisensi non-komersial 100% identik dengan halaman Login aplikasi -->
+    <footer class="footer-license">
+      📢 GRATIS &amp; TIDAK DIPERJUALBELIKAN — Khusus edukasi &amp; persiapan ujian SSW TG 2 (Non-Komersial). © 2026 Andika Perbawa
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const apiUrl = "https://api.github.com/repos/perbawa-dev/militan-tahu-apk/releases/latest";
+      const versionBadge = document.getElementById("versionBadge");
+      const sizeBadge = document.getElementById("sizeBadge");
+      const downloadBtn = document.getElementById("downloadBtn");
+      const waShareBtn = document.getElementById("waShareBtn");
+      const copyBtn = document.getElementById("copyBtn");
+
+      const pageUrl = window.location.href;
+      if (waShareBtn && pageUrl.startsWith("http")) {
+        const shareText = "🛡️ Militan Tahu — Aplikasi RPG belajar & simulasi ujian SSW TG 2 Pengolahan Makanan (Gratis & Non-Komersial). Download APK resmi di sini: " + pageUrl;
+        waShareBtn.href = "https://wa.me/?text=" + encodeURIComponent(shareText);
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener("click", async function () {
+          const urlToCopy = pageUrl.startsWith("http") ? pageUrl : downloadBtn.href;
+          try {
+            await navigator.clipboard.writeText(urlToCopy);
+            copyBtn.innerHTML = "<span>✅ Link Disalin!</span>";
+          } catch (_) {
+            const ta = document.createElement("textarea");
+            ta.value = urlToCopy;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+            copyBtn.innerHTML = "<span>✅ Link Disalin!</span>";
+          }
+          setTimeout(function () {
+            copyBtn.innerHTML = "<span>🔗 Salin Link</span>";
+          }, 2200);
+        });
+      }
+
+      fetch(apiUrl)
+        .then(function (res) { return res.ok ? res.json() : null; })
+        .then(function (data) {
+          if (!data) return;
+          if (data.tag_name && versionBadge) {
+            versionBadge.textContent = "✨ Versi " + data.tag_name + " (Terbaru)";
+          }
+          if (Array.isArray(data.assets)) {
+            const apk = data.assets.find(function (a) { return a.name && a.name.toLowerCase().endsWith(".apk"); });
+            if (apk) {
+              if (sizeBadge && apk.size) {
+                const mb = (apk.size / (1024 * 1024)).toFixed(1);
+                sizeBadge.textContent = "📦 " + apk.name + " (" + mb + " MB)";
+              }
+              if (downloadBtn && apk.browser_download_url) {
+                downloadBtn.href = apk.browser_download_url;
+              }
+            }
+          }
+        })
+        .catch(function () {});
+    })();
+  </script>
+</body>
+</html>
