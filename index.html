@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Militan Tahu — Aplikasi Belajar SSW TG 2 Pengolahan Makanan</title>
+  <meta name="description" content="Download gratis aplikasi RPG belajar & simulasi ujian Tokutei Ginou 2 (SSW TG 2) Pengolahan Makanan Jepang." />
+  <script src="https://tailwindcss.com"></script>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans JP', sans-serif;
+      background-color: #FFFDF9;
+      color: #1E293B;
+      background-image: radial-gradient(#E5B96E 0.85px, transparent 0.85px), radial-gradient(#E05A5A 0.75px, #FFFDF9 0.75px);
+      background-size: 34px 34px;
+      background-position: 0 0, 17px 17px;
+    }
+    .font-rpg {
+      font-family: 'Cinzel', serif;
+    }
+    .doodle-overlay {
+      background-image: url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' xmlns='http://w3.org fill='none' stroke='%2394A3B8' stroke-width='1.4' stroke-opacity='0.16' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M35 45c0-8 7-14 15-14s15 6 15 14v8H35v-8z'/%3E%3Ccircle cx='135' cy='42' r='11'/%3E%3Cpath d='M129 33l-4-8m16 8l4-8M131 41h.01M139 41h.01M133 46c1.5 1.5 2.5 1.5 4 0'/%3E%3Cpath d='M42 130l14-14m-14 0l14 14M135 122l4 8 9 1-6.5 6 1.5 9-8-4.5-8 4.5 1.5-9-6.5-6 9-1z'/%3E%3Cpath d='M88 22l3 6 6 3-6 3-3 6-3-6-6-3 6-3zM88 145l2 4 4 2-4 2-2 4-2-4-4-2 4-2z'/%3E%3C/g%3E%3C/svg%3E");
+    }
+    .btn-rpg {
+      background: linear-gradient(135deg, #E05A5A 0%, #C84B4B 100%);
+      box-shadow: 0 6px 0 #8F2D2D, 0 12px 24px rgba(224, 90, 90, 0.28);
+      transition: all 0.15s ease;
+    }
+    .btn-rpg:active {
+      transform: translateY(3px);
+      box-shadow: 0 3px 0 #8F2D2D, 0 6px 12px rgba(224, 90, 90, 0.25);
+    }
+  </style>
+</head>
+<body class="min-h-screen doodle-overlay antialiased selection:bg-rose-200 selection:text-rose-900">
+
+  <!-- Konfigurasi Repo GitHub Anda (Ganti username sesuai akun GitHub Anda) -->
+  <script>
+    const GITHUB_USERNAME = "perbawa-dev";
+    const GITHUB_REPO = "militan-tahu-apk";
+  </script>
+
+  <main class="max-w-xl mx-auto px-4 py-8 sm:py-12">
+    
+    <!-- Kartu Utama Hero -->
+    <section class="bg-white/90 backdrop-blur-md border-2 border-[#E5B96E]/70 rounded-3xl p-6 sm:p-8 shadow-xl text-center relative overflow-hidden">
+      
+      <!-- Lencana Status Gratis -->
+      <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-50 border border-[#E5B96E] text-amber-900 text-xs font-bold mb-5">
+        <span>🛡️</span>
+        <span>100% GRATIS & NON-KOMERSIAL</span>
+      </div>
+
+      <!-- Ilustrasi Emblem Perisai & 2 Katana -->
+      <div class="w-28 h-28 mx-auto mb-3 flex items-center justify-center">
+        <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-md">
+          <circle cx="60" cy="60" r="46" fill="#FFF9F0" stroke="#E05A5A" stroke-width="3.5" stroke-dasharray="6 3"/>
+          <!-- Pedang & Kuas Silang -->
+          <line x1="22" y1="22" x2="98" y2="98" stroke="#64748B" stroke-width="5" stroke-linecap="round"/>
+          <line x1="98" y1="22" x2="22" y2="98" stroke="#B45309" stroke-width="5" stroke-linecap="round"/>
+          <!-- Badan Perisai -->
+          <path d="M60 24 L90 36 V62 C90 81 76 94 60 101 C44 94 30 81 30 62 V36 Z" fill="#FFFDF9" stroke="#E5B96E" stroke-width="4"/>
+          <path d="M60 30 L84 40 V61 C84 77 73 88 60 94 C47 88 36 77 36 61 V40 Z" fill="none" stroke="#E05A5A" stroke-width="2"/>
+          <text x="60" y="59" text-anchor="middle" fill="#B91C1C" font-weight="800" font-size="11" font-family="sans-serif">Militan</text>
+          <text x="60" y="73" text-anchor="middle" fill="#92400E" font-weight="800" font-size="11" font-family="sans-serif">Tahu</text>
+        </svg>
+      </div>
+
+      <!-- Judul RPG -->
+      <h1 class="font-rpg text-3xl sm:text-4xl font-extrabold tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-[#C84B4B] via-[#D97706] to-[#C84B4B]">
+        MILITAN TAHU
+      </h1>
+      <p class="mt-1.5 inline-block px-3 py-1 rounded-lg bg-rose-50/80 border border-rose-200 text-rose-800 text-xs sm:text-sm font-bold">
+        特定技能2号 飲食料品製造業 • SSW TG 2
+      </p>
+      <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+        Aplikasi belajar mandiri & simulasi ujian <strong>Tokutei Ginou 2 Pengolahan Makanan</strong> bergaya RPG dengan asisten AI, kamus Kanji tulis tangan, dan sistem Pet.
+      </p>
+
+      <!-- Kotak Info Versi & Tombol Download -->
+      <div class="mt-6 bg-[#FFF9F0] border-2 border-[#E5B96E]/60 rounded-2xl p-4 sm:p-5">
+        <div class="flex flex-wrap items-center justify-center gap-2 text-xs font-semibold text-slate-600 mb-4">
+          <span id="versionBadge" class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 font-bold">
+            ✨ Versi Terbaru Siap Unduh
+          </span>
+          <span id="sizeBadge" class="px-2.5 py-1 rounded-md bg-white border border-slate-200">
+            📦 Android APK (Min. Android 7.0+)
+          </span>
+        </div>
+
+        <a id="downloadBtn"
+           href="#"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn-rpg w-full py-4 px-6 rounded-2xl text-white font-extrabold text-base sm:text-lg flex items-center justify-center gap-2.5">
+          <svg class="w-6 h-6 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3"/>
+          </svg>
+          <span>Download APK Resmi</span>
+        </a>
+
+        <!-- Catatan Rilis Otomatis -->
+        <p id="releaseNotes" class="mt-3 text-xs text-slate-500">
+          Mendukung simpan progres permanen dengan Akun Google & Mode Offline.
+        </p>
+
+        <!-- Tombol Bagikan Link ke WA -->
+        <button onclick="shareLink()"
+                class="mt-3 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-700 text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition">
+          <span>📲 Bagikan Link Halaman Download ke Grup WA</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Fitur Unggulan -->
+    <section class="mt-6 grid grid-cols-2 gap-3">
+      <div class="bg-white/90 border border-[#E5B96E]/50 rounded-2xl p-4 shadow-xs">
+        <div class="text-2xl mb-1">📘</div>
+        <h2 class="font-bold text-slate-800 text-sm">Bank Soal & Kanji TG 2</h2>
+        <p class="text-xs text-slate-500 mt-1">Latihan soal resmi pengolahan makanan & tulis tangan Kanji.</p>
+      </div>
+      <div class="bg-white/90 border border-[#E5B96E]/50 rounded-2xl p-4 shadow-xs">
+        <div class="text-2xl mb-1">⚔️</div>
+        <h2 class="font-bold text-slate-800 text-sm">Ujian Rank F ➔ SSS</h2>
+        <p class="text-xs text-slate-500 mt-1">Kalahkan Boss HACCP & kumpulkan bingkai serta Gear.</p>
+      </div>
+      <div class="bg-white/90 border border-[#E5B96E]/50 rounded-2xl p-4 shadow-xs">
+        <div class="text-2xl mb-1">🐾</div>
+        <h2 class="font-bold text-slate-800 text-sm">Taman Pet & Lelang</h2>
+        <p class="text-xs text-slate-500 mt-1">Pelihara Pet lucu, berkebun, dan tukar item di Balai Lelang.</p>
+      </div>
+      <div class="bg-white/90 border border-[#E5B96E]/50 rounded-2xl p-4 shadow-xs">
+        <div class="text-2xl mb-1">☁️</div>
+        <h2 class="font-bold text-slate-800 text-sm">Auto-Save Akun Google</h2>
+        <p class="text-xs text-slate-500 mt-1">Progres tersimpan aman di awan walau ganti HP atau update.</p>
+      </div>
+    </section>
+
+    <!-- Panduan Instalasi APK Android -->
+    <section class="mt-6 bg-white/90 border border-[#E5B96E]/50 rounded-3xl p-5 sm:p-6 shadow-xs">
+      <h2 class="font-extrabold text-slate-800 text-base flex items-center gap-2">
+        <span>📱</span>
+        <span>Cara Instal & Update di HP Android</span>
+      </h2>
+      <ol class="mt-3 space-y-2.5 text-xs sm:text-sm text-slate-600 list-decimal list-inside">
+        <li>Ketuk tombol merah <strong>Download APK Resmi</strong> di atas sampai unduhan selesai.</li>
+        <li>Buka file <strong>.apk</strong> yang terunduh dari notifikasi atau aplikasi <em>File Saya (My Files)</em>.</li>
+        <li>Jika HP meminta izin keamanan pertama kali, pilih <strong>Setelan ➔ Izinkan dari sumber ini</strong>, lalu ketuk <strong>Instal</strong>.</li>
+        <li>Untuk memperbarui ke versi baru, cukup instal langsung menimpa versi lama (<strong>data & progres tidak akan hilang</strong>).</li>
+      </ol>
+    </section>
+
+    <footer class="mt-8 text-center text-xs text-slate-500">
+      <p>Dibuat khusus untuk edukasi & persiapan ujian SSW TG 2 Indonesia–Jepang.</p>
+      <p class="mt-1 font-semibold text-slate-600">© 2026 Militan Tahu • Andika Perbawa</p>
+    </footer>
+
+  </main>
+
+  <script>
+    const fallbackUrl = `https://github.com{GITHUB_USERNAME}/${GITHUB_REPO}/releases/latest`;
+    const downloadBtn = document.getElementById('downloadBtn');
+    downloadBtn.href = fallbackUrl;
+
+    // Ambil otomatis link file .apk & versi terbaru dari GitHub Releases API
+    async function loadLatestRelease() {
+      if (GITHUB_USERNAME === "GANTI_USERNAME_GITHUB_ANDA") return;
+      try {
+        const res = await fetch(`https://github.com{GITHUB_USERNAME}/${GITHUB_REPO}/releases/latest`);
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data.tag_name) {
